@@ -1,0 +1,13 @@
+{
+  "name": "vk-player",
+  "version": "1.0.0",
+  "description": "VK Player",
+  "main": "main.js",
+  "author": "Siva I",
+  "build": {
+    "appId": "com.vkplayer.app",
+    "productName": "VK Player",
+    "win": { "target": "nsis", "icon": "icons/icon-512.png" },
+    "files": ["main.js", "index.html", "style.css", "script.js", "manifest.json", "sw.js", "icons/**/*"]
+  }
+}
